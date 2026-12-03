@@ -579,3 +579,47 @@ body:not(.light) .smashpro-logo-dark{display:block}
     margin-right:auto;
   }
 }
+
+
+/* Investment detail pages: match navbar width and place company details beside a compact image */
+@media(min-width:761px){
+  main.container{
+    width:100%;
+    max-width:1360px;
+    box-sizing:border-box;
+    padding:45px 56px 90px;
+    display:grid;
+    grid-template-columns:minmax(300px, 0.78fr) minmax(0, 1.22fr);
+    column-gap:64px;
+    row-gap:32px;
+    align-items:start;
+  }
+  main.container > .project-hero{
+    grid-column:1 / -1;
+    padding:35px 0 12px;
+  }
+  main.container > .project-image{
+    grid-column:1;
+    grid-row:2;
+    width:100%;
+    max-width:440px;
+    margin:0;
+    align-self:start;
+  }
+  main.container > .project-facts{
+    grid-column:2;
+    grid-row:2;
+    grid-template-columns:1fr;
+    gap:0;
+    margin:0;
+  }
+}
+@media(max-width:760px){
+  main.container{
+    display:block;
+  }
+  main.container > .project-image{
+    width:100%;
+    margin:0 0 28px;
+  }
+}
