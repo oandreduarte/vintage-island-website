@@ -482,3 +482,29 @@ html.light body{
   .home .portfolio-section{padding-top:104px}
   .home .portfolio-section h2{font-size:36px;margin-bottom:64px}
 }
+
+
+/* Match the desktop How I invest composition to the homepage */
+@media(min-width:761px){
+  .invest-page{
+    width:min(100% - 112px,1320px);
+    padding-top:128px;
+  }
+  .invest-page h1{
+    max-width:900px;
+    font-size:66px;
+    line-height:1.16;
+    letter-spacing:-.045em;
+    margin:0 auto 132px;
+    font-weight:400;
+  }
+  .invest-copy{
+    width:100%;
+    max-width:1200px;
+    margin:0 auto;
+    font-size:27px;
+    line-height:1.42;
+    text-align:center;
+  }
+  .invest-copy p{margin:0 0 40px}
+}
