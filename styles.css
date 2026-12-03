@@ -541,3 +541,6 @@ html.light body{
 
 /* Keep the Numo wordmark visible on the dark investment page */
 body:not(.light) .numo-logo{filter:brightness(0) invert(1)}
+
+/* AirCourts logo: white wordmark on dark theme */
+body:not(.light) .aircourts-logo{filter:brightness(0) invert(1)}
