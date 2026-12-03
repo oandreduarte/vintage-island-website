@@ -7,7 +7,12 @@ function applyTheme(theme){
  document.body.classList.toggle('light',theme==='light');
  if(brandLogo) brandLogo.src=theme==='light'?'/logos/vintage-island-black.svg':'/logos/vintage-island.svg';
  if(favicon) favicon.href=theme==='light'?'/favicon-light.svg':'/favicon-dark.svg';
- if(themeButton){themeButton.textContent=theme==='light'?'☀':'☾';themeButton.setAttribute('aria-label',theme==='light'?'Switch to dark theme':'Switch to light theme');}
+ if(themeButton){
+  themeButton.innerHTML=theme==='light'
+   ? '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path></svg>'
+   : '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"></path></svg>';
+  themeButton.setAttribute('aria-label',theme==='light'?'Switch to dark theme':'Switch to light theme');
+ }
  localStorage.setItem('vi-theme',theme);
 }
 applyTheme(localStorage.getItem('vi-theme')==='light'?'light':'dark');
