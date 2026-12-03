@@ -560,3 +560,6 @@ body:not(.light) .smashpro-logo-dark{display:block}
   .invest-page{width:min(100% - 112px,1200px)}
   .home .portfolio-section{max-width:960px}
 }
+
+/* Preserve the original Carbob wordmark proportions */
+.company-logo{width:auto;height:auto;max-width:260px;max-height:100px;object-fit:contain;object-position:left center}
