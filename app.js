@@ -17,6 +17,16 @@ function applyTheme(theme){
 }
 applyTheme(localStorage.getItem('vi-theme')==='light'?'light':'dark');
 themeButton?.addEventListener('click',()=>applyTheme(document.body.classList.contains('light')?'dark':'light'));
+const investmentsTrigger=document.querySelector('.nav-dropdown-trigger');
+const investmentsDropdown=document.querySelector('.nav-dropdown');
+investmentsTrigger?.setAttribute('aria-expanded','false');
+investmentsTrigger?.addEventListener('click',event=>{
+ if(window.matchMedia('(max-width: 760px)').matches){
+  event.preventDefault();
+  const expanded=investmentsDropdown?.classList.toggle('expanded')||false;
+  investmentsTrigger.setAttribute('aria-expanded',String(expanded));
+ }
+});
 const menuButton=document.querySelector('.menu-toggle');
 const siteNav=document.querySelector('.site-header nav');
 menuButton?.addEventListener('click',()=>{
