@@ -824,3 +824,27 @@ body.light .company-logo[src*="carbob.svg"]{filter:brightness(0)}
     margin-left:-23px;
   }
 }
+
+
+/* Mobile Investments submenu: collapsed until the parent is tapped */
+@media(max-width:760px){
+  .site-header nav .nav-dropdown-menu{display:none !important}
+  .site-header nav .nav-dropdown.expanded .nav-dropdown-menu{display:flex !important}
+  .site-header nav .nav-dropdown-trigger{
+    display:flex;
+    align-items:center;
+    gap:12px;
+  }
+  .site-header nav .nav-dropdown-trigger::after{
+    content:"";
+    width:8px;
+    height:8px;
+    border-right:1.5px solid currentColor;
+    border-bottom:1.5px solid currentColor;
+    transform:rotate(45deg) translateY(-2px);
+    transition:transform .18s ease;
+  }
+  .site-header nav .nav-dropdown.expanded .nav-dropdown-trigger::after{
+    transform:rotate(225deg) translate(-2px,-1px);
+  }
+}
