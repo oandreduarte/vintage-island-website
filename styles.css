@@ -448,3 +448,37 @@ html.light body{
   background:var(--bg);
   box-sizing:border-box;
 }
+
+
+/* Homepage mobile spacing and headline scale */
+@media(max-width:760px){
+  .home .hero{
+    padding-top:112px;
+  }
+  .home .hero h1{
+    max-width:620px;
+    font-size:clamp(38px,7.4vw,50px);
+    line-height:1.16;
+    letter-spacing:-.045em;
+  }
+  .home .hero .lead{
+    margin-top:96px;
+    font-size:21px;
+    line-height:1.42;
+  }
+  .home .portfolio-section{
+    padding-top:128px;
+  }
+  .home .portfolio-section h2{
+    font-size:42px;
+    line-height:1.18;
+    margin-bottom:88px;
+  }
+}
+@media(max-width:420px){
+  .home .hero{padding-top:88px}
+  .home .hero h1{font-size:clamp(36px,8.5vw,42px)}
+  .home .hero .lead{margin-top:76px;font-size:19px}
+  .home .portfolio-section{padding-top:104px}
+  .home .portfolio-section h2{font-size:36px;margin-bottom:64px}
+}
