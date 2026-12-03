@@ -553,3 +553,10 @@ body:not(.light) .aircourts-logo{filter:brightness(0) invert(1)}
 .smashpro-logo-dark{display:none}
 body:not(.light) .smashpro-logo-light{display:none}
 body:not(.light) .smashpro-logo-dark{display:block}
+
+/* Narrower page content to match the tighter investment-page reference */
+@media(min-width:761px){
+  .container,.home .container,.about-container,.contact-page{max-width:1200px}
+  .invest-page{width:min(100% - 112px,1200px)}
+  .home .portfolio-section{max-width:960px}
+}
