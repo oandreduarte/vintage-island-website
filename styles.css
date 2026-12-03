@@ -235,3 +235,25 @@ body.light .invest-reachout{background:#111;color:#fff}
 .contact-status.success{color:#2e9b62}
 .contact-status.error{color:#d84a4a}
 .contact-form button:disabled{opacity:.65;cursor:wait}
+
+
+/* Contact page — centered layout matching the original Framer design */
+.contact-page{width:100%;max-width:1420px;margin:0 auto;padding:125px 32px 90px}
+.contact-intro{max-width:880px;margin:0 auto 70px;text-align:center;padding:0}
+.contact-intro .eyebrow{display:none}
+.contact-intro h1{font-size:clamp(42px,4vw,48px);font-weight:500;letter-spacing:-.04em;margin:0 0 24px}
+.contact-intro .lead{display:none}
+.contact-form{width:100%;max-width:880px;margin:0 auto;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px}
+.contact-form>label:nth-of-type(3){grid-column:1/-1}
+.contact-form>label:nth-of-type(3) textarea{min-height:255px;resize:vertical}
+.contact-form .consent{grid-column:1/-1;justify-content:flex-start;gap:10px}
+.contact-form .button{grid-column:1/-1;width:100%;min-height:68px;border-radius:9px;background:#000;color:#fff;font-size:19px}
+.contact-form .contact-status{grid-column:1/-1}
+.contact-form input:not([type=checkbox]),.contact-form textarea{min-height:68px;padding:17px 19px;border-radius:9px;font-size:18px}
+@media(max-width:760px){
+ .contact-page{padding:75px 20px 60px}
+ .contact-intro{margin-bottom:42px}
+ .contact-form{grid-template-columns:1fr;gap:18px}
+ .contact-form>label:nth-of-type(3),.contact-form .consent,.contact-form .button,.contact-form .contact-status{grid-column:1}
+ .contact-form>label:nth-of-type(3) textarea{min-height:190px}
+}
