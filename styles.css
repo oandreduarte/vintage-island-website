@@ -816,3 +816,11 @@ body.light .company-logo[src*="carbob.svg"]{filter:brightness(0)}
     font-weight:400;
   }
 }
+
+
+/* Align the visible mobile wordmark with the page content gutter */
+@media(max-width:760px){
+  .site-header .brand{
+    margin-left:-23px;
+  }
+}
