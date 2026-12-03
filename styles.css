@@ -651,3 +651,48 @@ body:not(.light) .smashpro-logo-dark{display:block}
     margin:0;
   }
 }
+
+
+/* Homepage repair: investment-page grid must never affect the homepage */
+body.home main.container{
+  display:block;
+  grid-template-columns:none;
+  column-gap:normal;
+  row-gap:normal;
+}
+@media(min-width:761px){
+  body.home .hero{
+    display:block;
+    width:100%;
+    max-width:none;
+    text-align:center;
+  }
+  body.home .hero h1{
+    max-width:760px;
+    margin-left:auto;
+    margin-right:auto;
+    font-size:clamp(44px,3.6vw,58px);
+    line-height:1.16;
+  }
+  body.home .hero .lead{
+    max-width:1100px;
+    margin-left:auto;
+    margin-right:auto;
+  }
+  body.home .portfolio-section{
+    display:block;
+    width:100%;
+    max-width:1040px;
+    margin-left:auto;
+    margin-right:auto;
+  }
+}
+/* Scope the two-column image/details layout to investment detail pages only */
+@media(min-width:761px){
+  body:has(.project-hero) main.container{
+    display:grid;
+    grid-template-columns:minmax(0, 0.9fr) minmax(0, 1.1fr);
+    column-gap:64px;
+    align-items:start;
+  }
+}
