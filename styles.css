@@ -362,3 +362,32 @@ body.light .invest-reachout{background:#111;color:#fff}
   }
   .site-footer a,.about-footer a,.invest-page-body .site-footer a{font-size:14px}
 }
+
+
+/* Align every footer's content edges exactly with the shared navigation bar */
+.site-header,
+.site-footer,
+.about-footer,
+.home .home-footer,
+.invest-page-body .home-footer,
+.invest-page-body .site-footer{
+  width:100%;
+  max-width:1360px;
+  box-sizing:border-box;
+  margin-left:auto;
+  margin-right:auto;
+  padding-left:56px !important;
+  padding-right:56px !important;
+}
+@media(max-width:760px){
+  .site-header,
+  .site-footer,
+  .about-footer,
+  .home .home-footer,
+  .invest-page-body .home-footer,
+  .invest-page-body .site-footer{
+    max-width:100%;
+    padding-left:24px !important;
+    padding-right:24px !important;
+  }
+}
