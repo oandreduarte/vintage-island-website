@@ -783,3 +783,36 @@ body:not(.light) .volup-logo{filter:brightness(0) invert(1)}
 
 /* Carbob logo: black wordmark in light mode */
 body.light .company-logo[src*="carbob.svg"]{filter:brightness(0)}
+
+
+/* Mobile navigation refinement: compact hierarchy and consistent spacing */
+@media(max-width:760px){
+  .site-header nav{
+    padding:118px 28px 40px !important;
+    gap:22px !important;
+    align-items:flex-start;
+  }
+  .site-header nav > a,
+  .site-header nav > .nav-dropdown > .nav-dropdown-trigger{
+    font-size:29px !important;
+    line-height:1.2 !important;
+    font-weight:400;
+  }
+  .site-header nav .nav-dropdown{
+    width:100%;
+    gap:10px;
+  }
+  .site-header nav .nav-dropdown-menu{
+    width:100%;
+    padding:0 0 0 14px !important;
+    margin:0;
+    gap:8px !important;
+  }
+  .site-header nav .nav-dropdown-menu a{
+    display:block;
+    padding:2px 0 !important;
+    font-size:18px !important;
+    line-height:1.3 !important;
+    font-weight:400;
+  }
+}
