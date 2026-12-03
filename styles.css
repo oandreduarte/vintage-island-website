@@ -146,6 +146,15 @@ body.light .about-cta-button{background:#111;color:#fff}
   text-underline-offset:4px;
 }
 
+/* Keep the How I invest header full-width inside its flex-column body,
+   matching the Home and About navigation alignment. */
+body.invest-page-body > .site-header{
+  width:100%;
+  flex:0 0 auto;
+  margin-left:auto;
+  margin-right:auto;
+}
+
 /* How I invest — faithful layout from the supplied Framer reference */
 body.invest-page-body{min-height:100vh;display:flex;flex-direction:column}
 .invest-page{
