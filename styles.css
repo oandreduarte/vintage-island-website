@@ -544,3 +544,7 @@ body:not(.light) .numo-logo{filter:brightness(0) invert(1)}
 
 /* AirCourts logo: white wordmark on dark theme */
 body:not(.light) .aircourts-logo{filter:brightness(0) invert(1)}
+
+/* Slightly reduce the main imagery on individual investment pages */
+.project-image{width:94%;margin-left:auto;margin-right:auto;display:block}
+@media(max-width:700px){.project-image{width:97%}}
