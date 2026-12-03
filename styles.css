@@ -227,3 +227,11 @@ body.light .invest-reachout{background:#111;color:#fff}
 .invest-page-body .site-footer a {
   color:var(--text) !important;
 }
+
+
+/* Contact form feedback and honeypot */
+.contact-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.contact-status{min-height:1.6em;margin:0;font-size:15px}
+.contact-status.success{color:#2e9b62}
+.contact-status.error{color:#d84a4a}
+.contact-form button:disabled{opacity:.65;cursor:wait}
