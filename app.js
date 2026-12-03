@@ -12,3 +12,39 @@ function applyTheme(theme){
 applyTheme(localStorage.getItem('vi-theme')==='light'?'light':'dark');
 themeButton?.addEventListener('click',()=>applyTheme(document.body.classList.contains('light')?'dark':'light'));
 document.querySelector('.menu-toggle')?.addEventListener('click',()=>document.querySelector('nav')?.classList.toggle('open'));
+
+const contactForm=document.querySelector("#contact-form");
+if(contactForm){
+ const status=document.querySelector("#contact-status");
+ const submit=contactForm.querySelector('button[type="submit"]');
+ contactForm.addEventListener("submit",async event=>{
+  event.preventDefault();
+  if(!contactForm.reportValidity()) return;
+  submit.disabled=true;
+  submit.textContent="Sending…";
+  status.textContent="";
+  status.className="contact-status";
+  const values=new FormData(contactForm);
+  const payload={
+   name:values.get("name"),
+   email:values.get("email"),
+   message:values.get("message"),
+   consent:values.get("consent")==="on",
+   company:values.get("company")
+  };
+  try{
+   const response=await fetch("/api/contact",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
+   const result=await response.json();
+   if(!response.ok||!result.ok) throw new Error(result.error||"Unable to send message.");
+   contactForm.reset();
+   status.textContent="Thank you. Your message has been sent.";
+   status.classList.add("success");
+  }catch(error){
+   status.textContent=error.message||"Something went wrong. Please try again.";
+   status.classList.add("error");
+  }finally{
+   submit.disabled=false;
+   submit.textContent="Send message";
+  }
+ });
+}
