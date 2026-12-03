@@ -535,3 +535,6 @@ html.light body{
     text-align:center;
   }
 }
+
+/* Anchor offset for the sticky header */
+#how-i-invest{scroll-margin-top:120px}
