@@ -1,6 +1,6 @@
 @font-face{font-family:Inter;src:url('/fonts/inter-400.woff2')}@font-face{font-family:Inter;src:url('/fonts/inter-500.woff2');font-weight:500}@font-face{font-family:Inter;src:url('/fonts/inter-600.woff2');font-weight:600}@font-face{font-family:Inter;src:url('/fonts/inter-700.woff2');font-weight:700}
 :root{--bg:#000;--surface:#111;--text:#fff;--muted:#e5e5e5;--accent:#ff5e43;--line:#333}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,Arial,sans-serif;transition:background .2s,color .2s}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,Arial,sans-serif;transition:none}
 body.light{--bg:#f4f3f0;--surface:#fff;--text:#171717;--muted:#595959;--line:#dededb}
 a{color:inherit}.site-header{max-width:1480px;margin:auto;padding:38px 48px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .brand img{width:290px;max-height:58px;object-fit:contain;object-position:left}
@@ -390,4 +390,14 @@ body.light .invest-reachout{background:#111;color:#fff}
     padding-left:24px !important;
     padding-right:24px !important;
   }
+}
+
+
+/* Prevent theme flash during full-page navigation */
+html.light body{
+  --bg:#f4f3f0;
+  --surface:#fff;
+  --text:#171717;
+  --muted:#595959;
+  --line:#dededb;
 }
