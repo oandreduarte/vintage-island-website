@@ -213,3 +213,17 @@ body.light .invest-reachout{background:#111;color:#fff}
   .invest-page-body .site-footer{padding:24px 24px 48px;font-size:14px}
   .invest-page-body .site-footer a{font-size:14px}
 }
+
+
+/* Footer text color is consistent across every page and theme */
+.site-footer,
+.site-footer span,
+.site-footer a,
+.home .home-footer,
+.home .home-footer span,
+.home .home-footer a,
+.invest-page-body .site-footer,
+.invest-page-body .site-footer span,
+.invest-page-body .site-footer a {
+  color:var(--text) !important;
+}
