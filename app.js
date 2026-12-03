@@ -3,6 +3,7 @@ const themeButton=document.querySelector('.theme-toggle');
 const brandLogo=document.querySelector('.brand img');
 const favicon=document.querySelector('link[rel="icon"]');
 function applyTheme(theme){
+ document.documentElement.classList.toggle('light',theme==='light');
  document.body.classList.toggle('light',theme==='light');
  if(brandLogo) brandLogo.src=theme==='light'?'/logos/vintage-island-black.svg':'/logos/vintage-island.svg';
  if(favicon) favicon.href=theme==='light'?'/favicon-light.svg':'/favicon-dark.svg';
