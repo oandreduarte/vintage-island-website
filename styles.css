@@ -508,3 +508,9 @@ html.light body{
   }
   .invest-copy p{margin:0 0 40px}
 }
+
+
+/* Lighter typography for investment page titles beneath company logos */
+.project-hero h1{
+  font-weight:400;
+}
