@@ -11,7 +11,14 @@ function applyTheme(theme){
 }
 applyTheme(localStorage.getItem('vi-theme')==='light'?'light':'dark');
 themeButton?.addEventListener('click',()=>applyTheme(document.body.classList.contains('light')?'dark':'light'));
-document.querySelector('.menu-toggle')?.addEventListener('click',()=>document.querySelector('nav')?.classList.toggle('open'));
+const menuButton=document.querySelector('.menu-toggle');
+const siteNav=document.querySelector('.site-header nav');
+menuButton?.addEventListener('click',()=>{
+ const isOpen=siteNav?.classList.toggle('open')||false;
+ menuButton.textContent=isOpen?'×':'☰';
+ menuButton.setAttribute('aria-label',isOpen?'Close menu':'Open menu');
+ document.body.classList.toggle('menu-open',isOpen);
+});
 
 const contactForm=document.querySelector("#contact-form");
 if(contactForm){
