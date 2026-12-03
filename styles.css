@@ -192,6 +192,7 @@ body.invest-page-body{min-height:100vh;display:flex;flex-direction:column}
   line-height:1.2;
   font-weight:600;
 }
+body.light .invest-reachout{background:#111;color:#fff}
 .invest-reachout:hover{transform:translateY(-1px)}
 .invest-page-body .site-footer{
   width:100%;
