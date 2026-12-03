@@ -779,3 +779,7 @@ body:not(.light) .volup-logo{filter:brightness(0) invert(1)}
     width:min(100% - 96px,1184px);
   }
 }
+
+
+/* Carbob logo: black wordmark in light mode */
+body.light .company-logo[src*="carbob.svg"]{filter:brightness(0)}
