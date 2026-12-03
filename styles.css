@@ -118,8 +118,8 @@ a{color:inherit}.site-header{max-width:1480px;margin:auto;padding:38px 48px;disp
 .about-cta{text-align:center;padding:120px 0 110px}
 .about-cta h2{font-size:clamp(38px,3.2vw,58px);font-weight:400;line-height:1.25;letter-spacing:-.04em;margin:0 auto 72px;max-width:1450px}
 .about-cta-button{display:inline-flex;align-items:center;justify-content:center;background:#fff;color:#000;padding:23px 40px;border-radius:10px;text-decoration:none;font-size:22px;font-weight:600}
-.about-footer{border:0;margin-top:0;padding:30px max(48px,calc((100vw - 1480px)/2)) 70px;color:#aaa}
-.about-footer a{text-decoration:none;font-size:18px}
+.about-footer{border:0;margin-top:0;padding:30px max(48px,calc((100vw - 1480px)/2)) 70px;color:var(--text)}
+.about-footer a{text-decoration:none;font-size:18px;color:var(--text)}
 body.light .about-content{color:#595959}
 body.light .about-cta-button{background:#111;color:#fff}
 @media(max-width:760px){
