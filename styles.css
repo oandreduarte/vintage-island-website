@@ -538,3 +538,6 @@ html.light body{
 
 /* Anchor offset for the sticky header */
 #how-i-invest{scroll-margin-top:120px}
+
+/* Keep the Numo wordmark visible on the dark investment page */
+body:not(.light) .numo-logo{filter:brightness(0) invert(1)}
